@@ -1,2 +1,4 @@
 # TemplateForCompetitiveProgramming
 競プロで使うテンプレートなどまとめ
+拡張子がhppだったりcppだったりするのは気にしないでください…
+おそらくhppが前のやつです。消すのが面倒くさいのでそのままにしてありますが。
